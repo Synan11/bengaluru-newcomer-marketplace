@@ -1,0 +1,831 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+            xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+            xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"
+            xmlns:v="urn:schemas-microsoft-com:vml"
+            xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+            xmlns:w10="urn:schemas-microsoft-com:office:word"
+            xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+            xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+  <w:body>
+
+<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="100" w:after="40" w:line="240" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:b/><w:sz w:val="32"/><w:szCs w:val="32"/></w:rPr><w:t>Acharya Institute of Technology</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="0" w:after="40" w:line="240" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="28"/><w:szCs w:val="28"/></w:rPr><w:t>Department of Computer Science and Engineering</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="0" w:after="140" w:line="240" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t>Academic Year – (2025-26)</w:t></w:r>
+</w:p>
+
+<!-- Horizontal divider line -->
+<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="12" w:space="1" w:color="000000"/></w:pBdr><w:spacing w:before="0" w:after="240" w:line="240" w:lineRule="auto"/></w:pPr></w:p>
+
+<!-- Mini-project Group No Box on right -->
+<w:tbl>
+  <w:tblPr>
+    <w:tblW w:w="9360" w:type="dxa"/>
+    <w:jc w:val="center"/>
+    <w:tblBorders>
+      <w:top w:val="none"/><w:left w:val="none"/><w:bottom w:val="none"/><w:right w:val="none"/>
+      <w:insideH w:val="none"/><w:insideV w:val="none"/>
+    </w:tblBorders>
+  </w:tblPr>
+  <w:tr>
+    <w:tc>
+      <w:tcPr><w:tcW w:w="6000" w:type="dxa"/></w:tcPr>
+      <w:p><w:r><w:t></w:t></w:r></w:p>
+    </w:tc>
+    <w:tc>
+      <w:tcPr>
+        <w:tcW w:w="3360" w:type="dxa"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="8" w:color="000000"/>
+          <w:left w:val="single" w:sz="8" w:color="000000"/>
+          <w:bottom w:val="single" w:sz="8" w:color="000000"/>
+          <w:right w:val="single" w:sz="8" w:color="000000"/>
+        </w:tcBorders>
+      </w:tcPr>
+      <w:p>
+        <w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60" w:line="240" w:lineRule="auto"/></w:pPr>
+        <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:b/><w:sz w:val="24"/></w:rPr><w:t>  Mini-project Group No: [  ____  ]</w:t></w:r>
+      </w:p>
+    </w:tc>
+  </w:tr>
+</w:tbl>
+
+<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="400" w:after="160" w:line="240" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:i/><w:sz w:val="24"/></w:rPr><w:t>Mini-project [BCS586] Synopsis on</w:t></w:r>
+</w:p>
+
+<!-- Title: 22 Size, Bold, Times New Roman -->
+<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="200" w:after="450" w:line="360" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:b/><w:sz w:val="44"/><w:szCs w:val="44"/></w:rPr><w:t>Bengaluru Newcomer Marketplace: A Trust-Aware Platform for Verified Local Assistance and Service Coordination</w:t></w:r>
+</w:p>
+
+<w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="100" w:after="100" w:line="240" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:i/><w:sz w:val="24"/></w:rPr><w:t>Submitted by</w:t></w:r>
+</w:p>
+
+<!-- Submitted By Table -->
+<w:tbl>
+  <w:tblPr>
+    <w:tblW w:w="9360" w:type="dxa"/>
+    <w:jc w:val="center"/>
+    <w:tblBorders>
+      <w:top w:val="single" w:sz="6" w:color="000000"/>
+      <w:left w:val="single" w:sz="6" w:color="000000"/>
+      <w:bottom w:val="single" w:sz="6" w:color="000000"/>
+      <w:right w:val="single" w:sz="6" w:color="000000"/>
+      <w:insideH w:val="single" w:sz="4" w:color="000000"/>
+      <w:insideV w:val="single" w:sz="4" w:color="000000"/>
+    </w:tblBorders>
+  </w:tblPr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="22"/></w:rPr><w:t>Sl. No</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="22"/></w:rPr><w:t>Student USN</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="22"/></w:rPr><w:t>Student Name</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2000" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="22"/></w:rPr><w:t>Signature</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>1.</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>[Student 1 USN]</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>[Student 1 Name]</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2000" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t></w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>2.</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>[Student 2 USN]</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>[Student 2 Name]</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2000" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t></w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>3.</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>[Student 3 USN]</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>[Student 3 Name]</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2000" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t></w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>4.</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>[Student 4 USN]</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t>[Student 4 Name]</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2000" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="80" w:after="80"/></w:pPr><w:r><w:t></w:t></w:r></w:p></w:tc>
+  </w:tr>
+</w:tbl>
+
+<w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="350" w:after="140" w:line="240" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:b/><w:sz w:val="24"/></w:rPr><w:t>Date of Submission: [Date of Submission, e.g., November 2026]</w:t></w:r>
+</w:p>
+
+<w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="250" w:after="140" w:line="240" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:b/><w:sz w:val="24"/></w:rPr><w:t>Name of the Mini-project Guide with Designation: [Guide Name, Designation]</w:t></w:r>
+</w:p>
+
+<w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="250" w:after="0" w:line="240" w:lineRule="auto"/></w:pPr>
+  <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:b/><w:sz w:val="24"/></w:rPr><w:t>Signature of the Mini-project Guide with Date: ________________________________</w:t></w:r>
+</w:p>
+<w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>Abstract</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">Rapid economic expansion and premier educational infrastructure draw tens of thousands of students, relocating IT professionals, and migrant families to Bengaluru every month. Relocating to an unfamiliar metropolitan environment induces acute logistical anxiety regarding paying guest (PG) hygiene, lease deposit fairness, transit connectivity, and local municipal civic procedures. The proposed Bengaluru Newcomer Marketplace resolves this urban integration barrier by establishing a secure peer-to-peer digital assistance platform connecting newcomers directly with verified, experienced local residents. This initiative delivers profound societal impact by empowering knowledgeable residents to monetize their localized experiential expertise while providing vulnerable newcomers with empathetic, accompanied local guidance.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">Existing digital directories, map aggregators, and commercial rental brokers provide fragmented coordinate data or unvetted commercial listings, failing to deliver personalized, trustworthy, accompanied human guidance for newcomers. The objective of this mini-project is to design, develop, and evaluate a full-stack marketplace featuring a multi-criteria matching engine with Bayesian reputation smoothing, weekly availability slot locking, and an end-to-end transactional booking workflow coordinating assistance between newcomers and local experts.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">Grounded in recent advancements in location-aware recommendation systems and prior-weighted rating designs, the system is implemented using a decoupled three-tier architecture comprising a React Native (Expo) mobile client, a Node.js and Express RESTful API, and a relational MySQL database. The matching engine evaluates candidate experts through a linear utility blend incorporating service task coverage, neighborhood familiarity, Bayesian-smoothed trust scores, spoken language alignment, and weekly slot availability.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="180" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The mini-project successfully establishes an explainable, trust-resilient marketplace architecture that eliminates reliance on unverified online forums and commercial brokers, fostering a safer, more welcoming urban integration experience for Bengaluru newcomers while establishing a replicable framework for urban transition assistance.</w:t></w:r></w:p><w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>1. Introduction</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="140" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The evolution of peer-to-peer (P2P) service marketplaces and location-based human assistance platforms began with early online classifieds and ride-sharing systems, gradually maturing into collaborative consumption networks. While first-generation gig platforms commoditized manual labor and generalized freelancing, the rapid expansion of modern megacities has generated an emergent need for specialized &quot;hyperlocal tacit knowledge&quot; transfer. Urban newcomers routinely navigate complex local challenges—such as identifying reliable paying guest (PG) accommodations, assessing lease deposits, establishing optimal transit pass routes, and managing municipal civic documentation—that static digital maps and algorithmic aggregators cannot solve. Over the past decade, the transition from desktop web directories to mobile-first transactional ecosystems has demonstrated that human-in-the-loop guidance offers unprecedented trust and contextual adaptability, forming the technological foundation for modern newcomer assistance networks.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="140" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">Currently, newcomers to Bengaluru depend predominantly on informal social media groups, unmoderated messaging boards, real estate brokers, and static directory search engines. These existing systems suffer from severe structural shortcomings, including a rampant prevalence of accommodation scams, aggressive broker commissions, stale information, and a total absence of verified identity accountability. Furthermore, static map services can identify geographic coordinates but cannot evaluate neighborhood safety corridors, negotiate tenant rental agreements, or walk a newcomer through municipal office documentation. Consequently, newcomers face heightened financial risk, disorientation, and vulnerability without any recourse or structured booking guarantees.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="180" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The fundamental problem addressed in this mini-project is the lack of a secure, transparent, and trust-aware digital platform where newcomers can discover and book verified local residents for accompanied urban assistance without falling prey to commercial exploitation. To resolve this, the proposed Bengaluru Newcomer Marketplace implements a comprehensive mobile platform backed by a REST API that pairs newcomers with local experts through multi-attribute scoring, Bayesian reputation smoothing, weekly availability scheduling, and structured booking state transitions. This project is of vital importance in computer science and urban mobility, as it bridges algorithmic matching theory with real-world socioeconomic integration and transactional safety.</w:t></w:r></w:p><w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>2. Literature Survey (Last three years publications and works only)</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The paper titled &quot;Balancing Producer Fairness and Efficiency via Prior-Weighted Rating System Design&quot; (2024) by T. Ma, M. S. Bernstein, R. Johari, and N. Garg investigates reputation systems in digital marketplaces and demonstrates that raw arithmetic averages unfairly penalize new producers due to early evaluation noise. The authors propose a Bayesian prior-weighted smoothing formulation that anchors early scores to a platform baseline, effectively balancing consumer efficiency with producer fairness. However, their work remains theoretical and simulated without an empirical mobile marketplace implementation. The proposed mini-project adopts this Bayesian smoothing formulation directly into its matching engine with empirical parameters (C = 5, m = 4.0), preventing single-review distortion while maintaining cold-start fairness for newly verified local experts.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">In &quot;A Location-Aware Recommendation System (LARES) Combining Rating and Geographical Similarity&quot; (2026), Hamidah, A. S. Nugroho, D. I. Sensuse, and B. Prasetiyo propose a collaborative framework that integrates geographical proximity with rating similarity to overcome severe data sparsity in location-sensitive service discovery. Their findings demonstrate that blending spatial and qualitative signals yields significantly lower error rates in user matching. Nonetheless, their approach relies on historical user-item interaction matrices, which completely fail for first-time urban newcomers lacking prior transaction history. The proposed mini-project overcomes this limitation by implementing a query-time linear utility formulation combining task coverage, neighborhood knowledge, and availability slots.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The study &quot;What tourists seek in peer-to-peer tour experiences? A topic modeling approach of online reviews&quot; (2025) by X. Zhang, G. Pan, F. Meng, and J. Tang analyzes 211,610 reviews of local peer-led services and establishes that consumers prioritize interpersonal reassurance, safety navigation, and authentic tacit insights over algorithmic recommendations. Their analysis confirms that accompanied human assistance provides irreplaceable value during spatial orientation. However, their scope is confined strictly to leisure tourism, ignoring critical relocation needs such as housing inspection and civic onboarding. The proposed mini-project expands peer assistance across four vital newcomer domains, including rental due-diligence and municipal guidance.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">In &quot;A Hybrid Feature and Trust-Aggregation Recommender System in the Social Internet of Things&quot; (2024), A. Khelloufi et al. develop a trust-centric recommendation architecture designed to eliminate malicious and Sybil identities in decentralized service environments. Their model demonstrates that combining contextual features with explicit trust verification shields systems from collusive feedback. However, their architecture focuses on automated IoT nodes and lacks human service scheduling constraints or double-booking prevention. The proposed mini-project adapts these principles by enforcing verified transaction gatekeeping and database-level concurrency locks.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The research by C. Ceccarini, V. Nisi, and C. Prandi titled &quot;Exploring proximity-based recommendation criteria as a tool for information exchange and interactions between locals and tourists&quot; (2023) examines matchmaking between non-residents and local community members, reporting that user trust and personal safety represent the paramount adoption barriers. Their survey underscores the necessity of identity vetting and structured engagement protocols. Nevertheless, their project remained exploratory and did not engineer a functional booking or commission-tracking application. The proposed mini-project implements an end-to-end operational software stack featuring availability grids, request approvals, and post-service verified review integrity.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="180" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">In the economic analysis &quot;Controlling Fake Reviews&quot; (2024), Y. Yasui models platform game theory and demonstrates that unconstrained review forms incentivize fraudulent rating collusion among marketplace sellers. The study concludes that incorporating verified purchase requirements alongside monetary transaction fees creates decisive economic disincentives against rating manipulation. However, the model lacks software architectural validation. The proposed mini-project incorporates these economic defenses by binding reviews strictly to completed booking IDs and recording a transparent commission split on every transaction.</w:t></w:r></w:p><w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>3. Objectives</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="100" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The objectives of the mini-project that need to be achieved are as follows:</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="80" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Objective-1: To design and develop an intuitive, responsive cross-platform mobile application using React Native and Expo for newcomers and local experts.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="80" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Objective-2: To implement a secure, stateless user authentication system utilizing bcrypt password hashing and JSON Web Tokens (JWT).</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="80" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Objective-3: To develop a multi-attribute expert search and matching algorithm incorporating service task coverage, neighborhood locality, spoken languages, and weekly availability.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="80" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Objective-4: To formulate and integrate a Bayesian reputation smoothing algorithm that prevents review distortion and mitigates cold-start bias.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="80" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Objective-5: To construct a relational MySQL database schema enforcing transactional concurrency locks to eliminate double-booking of expert availability slots.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="80" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Objective-6: To engineer an end-to-end booking lifecycle managing requested, accepted, rejected, completed, and cancelled states with transparent commission logging.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="180" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Objective-7: To implement a verified review and rating module restricted strictly to authenticated newcomers following completed service engagements.</w:t></w:r></w:p><w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>4. Proposed Methodology</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The proposed methodology adopts a decoupled, client-server three-tier software architecture engineered specifically to support seamless mobile interactions between city newcomers and local experts. The client presentation tier is built using React Native and Expo, offering dedicated role-driven interface stacks for newcomers and experts while sharing a unified authentication gateway. The application logic tier comprises a modular Node.js and Express RESTful API responsible for token validation, query-time expert matching, concurrency-controlled booking state management, and transactional review logging. The persistence tier utilizes a normalized relational MySQL database schema that guarantees ACID compliance and structural referential integrity across all user, service, schedule, and transaction records.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">Data collection and localization for the Bengaluru metropolis involved seeding twenty-five prominent urban neighborhoods (e.g., Koramangala, Indiranagar, HSR Layout, Whitefield, Malleshwaram, BTM Layout), eight regional languages (Kannada, English, Hindi, Tamil, Telugu, Malayalam, Bengali, Marathi), and eleven specialized assistance services structured under four newcomer categories: Housing &amp; Relocation Due-Diligence, City Exploration &amp; Living Orientation, Daily Transit &amp; Metro Route Optimization, and Municipal Civic Procedures Assistance.</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="100" w:after="60" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:drawing>
+        <wp:inline distT="0" distB="0" distL="0" distR="0" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing">
+          <wp:extent cx="5486400" cy="3200400"/>
+          <wp:docPr id="Img1" name="Diagram"/>
+          <wp:cNvGraphicFramePr>
+            <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+          </wp:cNvGraphicFramePr>
+          <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+            <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+              <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:nvPicPr>
+                  <pic:cNvPr id="0" name="diagram.png"/>
+                  <pic:cNvPicPr/>
+                </pic:nvPicPr>
+                <pic:blipFill>
+                  <a:blip r:embed="rIdImg1" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"/>
+                  <a:stretch><a:fillRect/></a:stretch>
+                </pic:blipFill>
+                <pic:spPr>
+                  <a:xfrm>
+                    <a:off x="0" y="0"/>
+                    <a:ext cx="5486400" cy="3200400"/>
+                  </a:xfrm>
+                  <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+                </pic:spPr>
+              </pic:pic>
+            </a:graphicData>
+          </a:graphic>
+        </wp:inline>
+      </w:drawing>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="80" w:after="160" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+      </w:rPr>
+      <w:t>Diagram 4.1: Overall System Architecture of the Newcomer and Local Expert Assistance Platform</w:t>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>4.1. User Workflows and Interaction Design</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The Newcomer workflow guides the user through registration, credential hashing, and JWT token issuance. Upon logging in, the newcomer browses service categories, specifies distinct needs, selects preferred localities, and queries the matching engine. The application renders ranked expert profile cards equipped with dynamic explainability reason chips, transparent pricing, and past verified reviews. The newcomer selects a free weekly slot, enters location instructions, and initiates a booking request stored with status &quot;requested&quot;. Once the expert accepts, the newcomer performs a mock payment and subsequently unlocks the verified review window upon service delivery.</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="100" w:after="60" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:drawing>
+        <wp:inline distT="0" distB="0" distL="0" distR="0" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing">
+          <wp:extent cx="5486400" cy="2248500"/>
+          <wp:docPr id="Img2" name="Diagram"/>
+          <wp:cNvGraphicFramePr>
+            <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+          </wp:cNvGraphicFramePr>
+          <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+            <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+              <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:nvPicPr>
+                  <pic:cNvPr id="0" name="diagram.png"/>
+                  <pic:cNvPicPr/>
+                </pic:nvPicPr>
+                <pic:blipFill>
+                  <a:blip r:embed="rIdImg2" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"/>
+                  <a:stretch><a:fillRect/></a:stretch>
+                </pic:blipFill>
+                <pic:spPr>
+                  <a:xfrm>
+                    <a:off x="0" y="0"/>
+                    <a:ext cx="5486400" cy="2248500"/>
+                  </a:xfrm>
+                  <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+                </pic:spPr>
+              </pic:pic>
+            </a:graphicData>
+          </a:graphic>
+        </wp:inline>
+      </w:drawing>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="80" w:after="160" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+      </w:rPr>
+      <w:t>Diagram 4.2: Newcomer User Registration, Search, and Booking Workflow</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">The Local Expert workflow allows residents to register as service providers, configure their residency background, and define their operational parameters. Experts specify familiar Bengaluru localities via link tables, select spoken languages, and assign custom hourly or per-visit prices to offered services. Furthermore, experts configure a weekly availability grid encompassing twenty-one distinct weekday intervals (Morning, Afternoon, Evening). When incoming booking requests arrive, the expert reviews newcomer notes and exercises an accept or decline decision.</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="100" w:after="60" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:drawing>
+        <wp:inline distT="0" distB="0" distL="0" distR="0" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing">
+          <wp:extent cx="5486400" cy="2248500"/>
+          <wp:docPr id="Img3" name="Diagram"/>
+          <wp:cNvGraphicFramePr>
+            <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+          </wp:cNvGraphicFramePr>
+          <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+            <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+              <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:nvPicPr>
+                  <pic:cNvPr id="0" name="diagram.png"/>
+                  <pic:cNvPicPr/>
+                </pic:nvPicPr>
+                <pic:blipFill>
+                  <a:blip r:embed="rIdImg3" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"/>
+                  <a:stretch><a:fillRect/></a:stretch>
+                </pic:blipFill>
+                <pic:spPr>
+                  <a:xfrm>
+                    <a:off x="0" y="0"/>
+                    <a:ext cx="5486400" cy="2248500"/>
+                  </a:xfrm>
+                  <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+                </pic:spPr>
+              </pic:pic>
+            </a:graphicData>
+          </a:graphic>
+        </wp:inline>
+      </w:drawing>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="80" w:after="160" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+      </w:rPr>
+      <w:t>Diagram 4.3: Local Expert Registration, Profile Setup, and Availability Slot Management Workflow</w:t>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>4.2. Concurrency Control and Booking State Transitions</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">To prevent conflicting engagements and race conditions, the booking service executes inside a MySQL database transaction. When a newcomer requests a slot, the system executes a &quot;SELECT ... FOR UPDATE&quot; lock to verify that the expert has no existing booking in &quot;requested&quot; or &quot;accepted&quot; state for that exact date and time interval. The booking transitions through a formal finite state machine: starting at &quot;requested&quot;, transitioning to &quot;accepted&quot; (or &quot;rejected&quot;), moving to &quot;completed&quot; upon verified service fulfillment, and supporting pre-service &quot;cancelled&quot; states. Mock payment records a twenty percent platform fee while disbursing eighty percent direct earnings to the expert.</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="100" w:after="60" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:drawing>
+        <wp:inline distT="0" distB="0" distL="0" distR="0" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing">
+          <wp:extent cx="5486400" cy="2496300"/>
+          <wp:docPr id="Img4" name="Diagram"/>
+          <wp:cNvGraphicFramePr>
+            <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+          </wp:cNvGraphicFramePr>
+          <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+            <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+              <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:nvPicPr>
+                  <pic:cNvPr id="0" name="diagram.png"/>
+                  <pic:cNvPicPr/>
+                </pic:nvPicPr>
+                <pic:blipFill>
+                  <a:blip r:embed="rIdImg4" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"/>
+                  <a:stretch><a:fillRect/></a:stretch>
+                </pic:blipFill>
+                <pic:spPr>
+                  <a:xfrm>
+                    <a:off x="0" y="0"/>
+                    <a:ext cx="5486400" cy="2496300"/>
+                  </a:xfrm>
+                  <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+                </pic:spPr>
+              </pic:pic>
+            </a:graphicData>
+          </a:graphic>
+        </wp:inline>
+      </w:drawing>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="80" w:after="160" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+      </w:rPr>
+      <w:t>Diagram 4.4: End-to-End Booking Request and Response State Machine Workflow</w:t>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>4.3. Multi-Attribute Matching and Bayesian Trust Formulation</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">Candidate experts are evaluated using a multi-criteria scoring function that balances task requirements, geographic knowledge, reputation reliability, language fluency, and schedule availability. Rather than penalizing versatile experts with standard Jaccard intersection metrics, the service dimension computes set coverage: S = (needs expert offers) / (needs user selected). Locality coverage L evaluates to 1.0 if the expert operates in the requested neighborhood, and 0.0 otherwise. Language alignment G computes the proportion of requested languages spoken by the expert, and availability A evaluates whether the expert is free during the requested weekly time slot.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="80" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">Reputation trust T applies Bayesian shrinkage smoothing based on Ma et al. (2024). Raw arithmetic averages allow a newly joined expert with a single 5.0 rating to unfairly outrank an established expert with fifty 4.8 ratings. Bayesian smoothing anchors the expert score to the platform prior baseline (m = 4.0) with a prior weight of C = 5 reviews:</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="0" w:after="80" w:line="280" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Smoothed Rating = (C * m + rating_sum) / (C + rating_count),       T = (Smoothed Rating - 1) / 4</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="0" w:after="120" w:line="280" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Score = 0.40 * S + 0.20 * L + 0.20 * T + 0.10 * G + 0.10 * A</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="140" w:after="60" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="both"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+      </w:rPr>
+      <w:t>Table 4.1: Mathematical Symbolic Representations and Parameter Definitions</w:t>
+    </w:r>
+  </w:p>
+<w:tbl>
+  <w:tblPr>
+    <w:tblW w:w="9360" w:type="dxa"/>
+    <w:jc w:val="center"/>
+    <w:tblBorders>
+      <w:top w:val="single" w:sz="6" w:color="000000"/>
+      <w:left w:val="single" w:sz="6" w:color="000000"/>
+      <w:bottom w:val="single" w:sz="6" w:color="000000"/>
+      <w:right w:val="single" w:sz="6" w:color="000000"/>
+      <w:insideH w:val="single" w:sz="4" w:color="000000"/>
+      <w:insideV w:val="single" w:sz="4" w:color="000000"/>
+    </w:tblBorders>
+  </w:tblPr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>Symbol</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>Parameter Name</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>Design Weight</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3760" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>Mathematical Formulation &amp; Meaning</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>S</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Service Task Coverage</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>0.40</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3760" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>|Needs(e) ∩ Needs(u)| / |Needs(u)|</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>L</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Locality Familiarity</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>0.20</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3760" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>1.0 if Area(req) ∈ Areas(e), else 0.0</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>T</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Bayesian Smoothed Trust</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>0.20</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3760" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>(Smoothed - 1.0) / 4.0, normalized to [0, 1]</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>G</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Language Alignment</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>0.10</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3760" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>|Langs(e) ∩ Langs(u)| / |Langs(u)|</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="1200" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>A</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="2800" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Weekly Slot Availability</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>0.10</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="3760" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>1.0 if Slot(req) ∈ FreeSlots(e), else 0.0</w:t></w:r></w:p></w:tc>
+  </w:tr>
+</w:tbl>
+<w:p>
+    <w:pPr>
+      <w:spacing w:before="100" w:after="60" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:drawing>
+        <wp:inline distT="0" distB="0" distL="0" distR="0" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing">
+          <wp:extent cx="5486400" cy="3246120"/>
+          <wp:docPr id="Img5" name="Diagram"/>
+          <wp:cNvGraphicFramePr>
+            <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+          </wp:cNvGraphicFramePr>
+          <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+            <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+              <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:nvPicPr>
+                  <pic:cNvPr id="0" name="diagram.png"/>
+                  <pic:cNvPicPr/>
+                </pic:nvPicPr>
+                <pic:blipFill>
+                  <a:blip r:embed="rIdImg5" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"/>
+                  <a:stretch><a:fillRect/></a:stretch>
+                </pic:blipFill>
+                <pic:spPr>
+                  <a:xfrm>
+                    <a:off x="0" y="0"/>
+                    <a:ext cx="5486400" cy="3246120"/>
+                  </a:xfrm>
+                  <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+                </pic:spPr>
+              </pic:pic>
+            </a:graphicData>
+          </a:graphic>
+        </wp:inline>
+      </w:drawing>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="80" w:after="160" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+      </w:rPr>
+      <w:t>Diagram 4.5: Multi-Attribute Matching and Bayesian Trust Rating Algorithm Workflow</w:t>
+    </w:r>
+  </w:p><w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>5. Requirements</w:t>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>5.1. Functional requirements:</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Newcomer Module Requirements:</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  User Registration and Authentication: The system shall permit newcomers to register and log in securely, generating signed JSON Web Tokens for stateless session authorization.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Category and Need Exploration: The system shall provide structured exploration across four newcomer categories and allow selection of specific local assistance tasks.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Locality and Language Filtering: The platform shall enable newcomers to specify target Bengaluru operational neighborhoods and preferred spoken languages.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Explainable Algorithmic Ranking: The system shall score candidate experts using multi-criteria coverage and Bayesian smoothing, displaying dynamic explainable reason chips on each expert card.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Expert Profile Inspection: The system shall present comprehensive expert profiles detailing residency tenure, offered services, pricing units, spoken languages, and past verified ratings.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Assistance Request Dispatch: The system shall allow newcomers to select available dates and time slots (Morning, Afternoon, Evening) and attach descriptive location instructions.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Lifecycle Status Tracking: The system shall track real-time booking states (requested, accepted, rejected, completed, cancelled) in the user interface.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Mock Payment Simulation: The system shall execute mock payments upon booking acceptance, recording a twenty percent platform commission and eighty percent expert payout.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Verified Review Submission: The system shall enforce that only authenticated newcomers who have completed a booking can submit a one to five-star rating and textual review.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Local Expert Module Requirements:</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Expert Onboarding and Authentication: The platform shall permit local residents to register with the expert role and authenticate via JWT bearer tokens.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Profile and Knowledge Management: The system shall allow experts to maintain professional biographies, years of Bengaluru residence, and primary occupations.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Neighborhood Operational Area Association: The platform shall enable experts to link multiple familiar Bengaluru neighborhoods from twenty-five pre-seeded localities.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Spoken Language Association: The system shall enable experts to associate fluent communication languages from eight pre-seeded regional languages.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Service Catalog and Custom Pricing: The platform shall enable experts to select offered services and establish customized hourly or per-visit prices.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Weekly Availability Grid Management: The system shall provide an interactive grid allowing experts to activate or deactivate availability across twenty-one distinct weekday intervals.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Booking Decision Handling: The system shall notify experts of incoming requests and provide actions to accept or decline bookings.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Service Delivery Completion: The platform shall enable experts to mark accepted assistance sessions as completed to finalize transactions and disburse earnings.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="140" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Earnings and Review Oversight: The system shall calculate cumulative disbursed earnings, track pending amounts in escrow, and display authentic customer feedback.</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>5.2. Non-functional requirements:</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Performance: The ranking engine shall evaluate and rank candidate experts within 300 milliseconds for a standard query across the localized dataset.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Reliability and Concurrency: The system shall prevent race conditions and double-booking using transactional database locking (SELECT ... FOR UPDATE).</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Security and Cryptography: Passwords shall be salted and hashed using bcrypt (10 rounds); all authenticated API endpoints shall validate signed JWTs with strict expiration.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Data Integrity: Referential integrity shall be enforced through foreign key constraints with ON DELETE RESTRICT to preserve historical audit logs.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Scalability: The decoupled RESTful architecture shall support horizontal scaling of API instances independently from database storage.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="140" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Usability: The mobile user interface shall present clear status badges, explainable reason chips, and immediate validation feedback across all mobile viewports.</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>5.3. Software requirements:</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Operating System: Windows 10/11, Ubuntu Linux 22.04 LTS, or macOS Sonoma.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Runtime Environment: Node.js (version 18.0.0 or higher, tested on v24.16.0).</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Backend Web Framework: Express.js (v4.19.2) implementing RESTful route controllers.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Mobile Frontend Framework: React Native with Expo SDK (v51.0.0).</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Mobile Navigation Libraries: React Navigation (Native Stack v6.9.26 and Bottom Tabs v6.5.20).</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Database Management System: MySQL Server 8.0+ Community Edition with InnoDB storage engine.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Database Connector: mysql2/promise (v3.9.7) connection pooling with SQLite zero-config fallback.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Authentication Utilities: bcryptjs (v2.4.3) for credential hashing and jsonwebtoken (v9.0.2).</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="140" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Development Environment: Visual Studio Code, Postman API Client, and Git Version Control.</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>5.4. Hardware requirements:</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Development Workstation Processor: Intel Core i5 / AMD Ryzen 5 (quad-core 2.4 GHz or higher).</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Workstation Memory: Minimum 8 GB RAM (16 GB recommended for concurrent Metro bundler execution).</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Storage: Minimum 10 GB free solid-state drive (SSD) storage for dependencies and database storage.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Display Resolution: 1920 x 1080 Full HD display monitor.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="140" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Target Mobile Testing Device: Android physical device (Android 10.0+) or iOS device (iOS 14.0+) running Expo Go, or Android Virtual Device (AVD).</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>5.5. Other requirements:</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Network Bandwidth: Active local Wi-Fi or broadband connection supporting HTTP/REST communication between the mobile client and backend API host.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Stateless Client-Side Storage: Device storage access via Expo SecureStore for encrypted persistence of authentication bearer tokens.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="180" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Cross-Platform Compatibility: Seamless execution across both Android and iOS mobile platforms through Expo runtime abstraction.</w:t></w:r></w:p><w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>6. Deliverables and Use cases</w:t>
+    </w:r>
+  </w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>6.1. Deliverables</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Intermediate Deliverables:</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Mini-Project Synopsis Document: Academic proposal outlining project scope, literature survey, methodology, requirements, and execution timeline.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Software Requirements Specification (SRS): Comprehensive formal document delineating all functional and non-functional specifications.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  System Architecture &amp; Database Schema Design: Architectural diagrams, relational schemas (DDL), and entity-relationship models for the marketplace.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  RESTful API Endpoint Documentation: Detailed endpoint schemas specifying request payloads, responses, headers, and error codes.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  UI/UX Wireframes and Navigation Prototypes: Screen blueprints illustrating newcomer and expert mobile workflows.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Final Deliverables:</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Cross-Platform Mobile Application: Production-ready React Native (Expo) app supporting Newcomer and Expert role experiences.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Backend RESTful Web Service: Robust Node.js and Express API implementing authentication, ranking algorithms, and booking state machines.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Localized Relational Database: MySQL 8.0 schema pre-seeded with 25 Bengaluru localities, 8 languages, 11 services, and benchmark profiles.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Algorithmic Matching Engine: Tested ranking service implementation featuring Bayesian reputation smoothing and sensitivity verification.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Final Mini-Project Technical Report: Comprehensive academic report documenting implementation, test cases, and evaluation results.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="140" w:line="360" w:lineRule="auto"/><w:ind w:left="360" w:hanging="240"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">•  Project Demonstration Suite: Verified demo scripts, recorded walkthroughs, and presentation slides for academic evaluation.</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="180" w:after="90" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="28"/>
+        <w:szCs w:val="28"/>
+      </w:rPr>
+      <w:t>6.2. Use cases</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Use Case 1 (UC-1): Newcomer Seeking PG Due-Diligence and Booking a Local Expert</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Primary Actor: Relocating Student Newcomer (Rohit Verma)</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Preconditions: Newcomer is authenticated and holds a valid JWT token.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Description: The newcomer launches the mobile app, selects the &quot;Housing &amp; Relocation&quot; category, and chooses &quot;PG &amp; Hostel Discovery Walk&quot; and &quot;Rental Neighborhood Due-Diligence&quot;. The user specifies &quot;Koramangala&quot; as the target neighborhood, selects &quot;Hindi&quot; and &quot;English&quot;, and chooses &quot;Saturday Morning&quot;. The ranking engine scores available experts and ranks Kavitha Rao first (Score: 0.986) with explainability chips: &quot;Covers all 2 requested needs&quot;, &quot;Knows Koramangala&quot;, &quot;4.7 rating (50 reviews)&quot;, and &quot;Free Saturday morning&quot;. The newcomer reviews her profile, enters notes requesting a walkthrough near Christ University, and confirms the request.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Postconditions: A new booking record is created in the database with status &quot;requested&quot; and payment status &quot;unpaid&quot;.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Use Case 2 (UC-2): Local Expert Setting Up Weekly Availability and Managing Incoming Requests</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Primary Actor: Local Expert (Kavitha Rao)</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Preconditions: Expert is authenticated and logged into the expert role interface.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Description: The expert opens the &quot;Weekly Slots&quot; tab and toggles Saturday Morning, Saturday Afternoon, and Sunday Morning on the interactive 7x3 grid, saving her schedule. When an incoming booking request arrives from Rohit Verma, the expert navigates to the &quot;Booking Requests&quot; tab, inspects the requested date, time slot, and newcomer notes, and taps &quot;Accept Request&quot;. The API verifies slot availability inside a database transaction and updates the status.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Postconditions: The booking status updates to &quot;accepted&quot;, reserving the expert&apos;s time slot and enabling newcomer payment.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="60" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:b/></w:rPr><w:t xml:space="preserve">Use Case 3 (UC-3): Service Delivery Completion, Mock Payment Split, and Verified Review Submission</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Primary Actors: Newcomer (Rohit Verma) and Local Expert (Kavitha Rao)</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Preconditions: Booking is in &quot;accepted&quot; status.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Description: The newcomer taps &quot;Pay Now&quot; on the accepted booking screen. The mock payment gateway marks the booking as &quot;paid&quot;, logging an 80% direct expert earning (₹719.20) and a 20% platform commission fee (₹179.80). On Saturday, the expert conducts the in-person PG inspection with the newcomer and subsequently taps &quot;Mark Service Completed&quot;. With the booking in &quot;completed&quot; state, the newcomer accesses the verified review modal, awards 5 stars, writes feedback praising the neighborhood water supply due-diligence, and submits. The system atomically inserts the review and increments the expert&apos;s rating_sum and rating_count.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="180" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">• Postconditions: The review is permanently bound to the booking (enforcing the 1:1 constraint), updating the expert&apos;s smoothed reputation score for future searches.</w:t></w:r></w:p><w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>7. Gant Chart:</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="120" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">A Gantt chart is a project management tool that visually represents the timeline and progress of the mini-project. The project execution timeline is organized into distinct phases spanning topic selection, literature survey, system design, implementation, testing, and final documentation across a sixteen-week duration during Academic Year (2025-26).</w:t></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="140" w:after="60" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="both"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+      </w:rPr>
+      <w:t>Table 7.1: Mini-Project Task Schedule, Execution Milestones, and Dependencies</w:t>
+    </w:r>
+  </w:p>
+<w:tbl>
+  <w:tblPr>
+    <w:tblW w:w="9360" w:type="dxa"/>
+    <w:jc w:val="center"/>
+    <w:tblBorders>
+      <w:top w:val="single" w:sz="6" w:color="000000"/>
+      <w:left w:val="single" w:sz="6" w:color="000000"/>
+      <w:bottom w:val="single" w:sz="6" w:color="000000"/>
+      <w:right w:val="single" w:sz="6" w:color="000000"/>
+      <w:insideH w:val="single" w:sz="4" w:color="000000"/>
+      <w:insideV w:val="single" w:sz="4" w:color="000000"/>
+    </w:tblBorders>
+  </w:tblPr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>Task</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>Start Date</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>End Date</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>Duration</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="20"/></w:rPr><w:t>Dependencies</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Topic Selection &amp; Problem Formulation</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Feb 1, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Feb 7, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>7 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>-</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Literature Review &amp; Background Research</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Feb 8, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Feb 21, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>14 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Topic Selection</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Mini-Project Synopsis Writing &amp; Defense</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Feb 22, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Mar 2, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>9 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Literature Review</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Relational Database Schema Design &amp; Seeding</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Mar 3, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Mar 12, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>10 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Synopsis Defense</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Backend REST API &amp; Auth Pipeline Development</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Mar 13, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Mar 26, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>14 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Database Design</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Matching Algorithm &amp; Bayesian Rating Engine</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Mar 27, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Apr 5, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>10 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>API Development</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>React Native (Expo) Mobile Client Development</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Apr 6, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Apr 22, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>17 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Matching Engine</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>System Integration &amp; Concurrency Testing</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Apr 23, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>May 2, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>10 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Mobile Client</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Algorithm Sensitivity Evaluation &amp; Usability</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>May 3, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>May 10, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>8 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>System Integration</w:t></w:r></w:p></w:tc>
+  </w:tr>
+  <w:tr>
+    <w:tc><w:tcPr><w:tcW w:w="3360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="left"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Final Report Writing, Codebase Review &amp; Submission</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>May 11, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>May 20, 2026</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1300" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>10 days</w:t></w:r></w:p></w:tc>
+    <w:tc><w:tcPr><w:tcW w:w="1500" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="60" w:after="60"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Sensitivity Testing</w:t></w:r></w:p></w:tc>
+  </w:tr>
+</w:tbl>
+<w:p><w:r><w:br w:type="page"/></w:r></w:p><w:p>
+    <w:pPr>
+      <w:spacing w:before="240" w:after="120" w:line="360" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+        <w:b/>
+        <w:sz w:val="32"/>
+        <w:szCs w:val="32"/>
+      </w:rPr>
+      <w:t>8. References</w:t>
+    </w:r>
+  </w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="100" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">[1] T. Ma, M. S. Bernstein, R. Johari, and N. Garg, &quot;Balancing Producer Fairness and Efficiency via Prior-Weighted Rating System Design,&quot; in Proc. 18th Int. AAAI Conf. on Web and Social Media (ICWSM), Buffalo, NY, USA, 2024, pp. 982–994, arXiv:2207.04369.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="100" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">[2] Hamidah, A. S. Nugroho, D. I. Sensuse, and B. Prasetiyo, &quot;A Location-Aware Recommendation System (LARES) Combining Rating and Geographical Similarity,&quot; Engineering, Technology &amp; Applied Science Research, vol. 16, no. 2, pp. 32777–32785, Apr. 2026, doi: 10.48084/etasr.16104.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="100" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">[3] X. Zhang, G. Pan, F. Meng, and J. Tang, &quot;What tourists seek in peer-to-peer tour experiences? A topic modeling approach of online reviews,&quot; Journal of Vacation Marketing, vol. 31, no. 1, pp. 206–222, Jan. 2025, doi: 10.1177/13567667231191502.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="100" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">[4] A. Khelloufi, A. Khelil, A. Naouri, A. Ben Sada, H. Ning, N. Aung, and S. Dhelim, &quot;A Hybrid Feature and Trust-Aggregation Recommender System in the Social Internet of Things,&quot; IEEE Access, vol. 12, pp. 126460–126477, Jun. 2024, doi: 10.1109/ACCESS.2024.3411887.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="100" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">[5] C. Ceccarini, V. Nisi, and C. Prandi, &quot;Exploring proximity-based recommendation criteria as a tool for information exchange and interactions between locals and tourists,&quot; Multimedia Tools and Applications, vol. 82, no. 4, pp. 5229–5252, Feb. 2023, doi: 10.1007/s11042-022-13369-y.</w:t></w:r></w:p><w:p><w:pPr><w:jc w:val="both"/><w:spacing w:before="0" w:after="100" w:line="360" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:t xml:space="preserve">[6] Y. Yasui, &quot;Controlling Fake Reviews,&quot; Munich Personal RePEc Archive (MPRA), MPRA Paper No. 108177, Munich, Germany, Tech. Rep., 2024.</w:t></w:r></w:p>
+    <w:sectPr>
+      <w:headerReference w:type="default" r:id="rIdHeader1"/>
+      <w:footerReference w:type="default" r:id="rIdFooter1"/>
+      <w:titlePg/>
+      <w:pgSz w:w="12240" w:h="15840"/>
+      <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="720" w:footer="720" w:gutter="0"/>
+      <w:cols w:space="720"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

@@ -103,6 +103,29 @@ export default function HomeScreen({ navigation }) {
         <Text style={styles.bannerSub}>Get paired with long-term residents for PG visits, rental checks, and commute advice.</Text>
       </View>
 
+      {/* AI Assistant Quick Banner */}
+      <TouchableOpacity
+        style={styles.aiBanner}
+        onPress={() => navigation.navigate('AiAssistant')}
+        activeOpacity={0.88}
+      >
+        <View style={styles.aiBannerLeft}>
+          <View style={styles.aiIconBubble}>
+            <Text style={{ fontSize: 20 }}>🤖</Text>
+          </View>
+          <View style={{ flex: 1 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+              <Text style={styles.aiBannerTitle}>Bengaluru AI Assistant</Text>
+              <View style={styles.aiNewPill}>
+                <Text style={styles.aiNewText}>NEW</Text>
+              </View>
+            </View>
+            <Text style={styles.aiBannerSub}>Ask questions, generate settlement roadmaps, or find matched experts with AI.</Text>
+          </View>
+        </View>
+        <Text style={styles.aiArrow}>→</Text>
+      </TouchableOpacity>
+
       {/* 1. Category Tabs */}
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>1. Select Newcomer Category</Text>
@@ -305,6 +328,66 @@ const styles = StyleSheet.create({
     color: '#94A3B8',
     marginTop: 4,
     lineHeight: 16,
+  },
+  aiBanner: {
+    backgroundColor: '#EEF2FF',
+    borderWidth: 1.5,
+    borderColor: '#C7D2FE',
+    borderRadius: 16,
+    padding: 14,
+    marginBottom: 20,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    shadowColor: '#4F46E5',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.08,
+    shadowRadius: 4,
+    elevation: 2
+  },
+  aiBannerLeft: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    flex: 1
+  },
+  aiIconBubble: {
+    width: 42,
+    height: 42,
+    borderRadius: 21,
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1,
+    borderColor: '#E0E7FF',
+    alignItems: 'center',
+    justifyContent: 'center'
+  },
+  aiBannerTitle: {
+    fontSize: 14,
+    fontWeight: '800',
+    color: '#1E1B4B'
+  },
+  aiNewPill: {
+    backgroundColor: '#4F46E5',
+    paddingHorizontal: 6,
+    paddingVertical: 1,
+    borderRadius: 4
+  },
+  aiNewText: {
+    fontSize: 9,
+    fontWeight: '800',
+    color: '#FFFFFF'
+  },
+  aiBannerSub: {
+    fontSize: 11,
+    color: '#4338CA',
+    marginTop: 2,
+    lineHeight: 15
+  },
+  aiArrow: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: '#4F46E5',
+    marginLeft: 8
   },
   section: {
     marginBottom: 20,

@@ -46,6 +46,31 @@ async function authenticateToken(req, res, next) {
   }
 }
 
+async function optionalAuth(req, res, next) {
+  const authHeader = req.headers['authorization'];
+  const token = authHeader && authHeader.startsWith('Bearer ') 
+    ? authHeader.split(' ')[1] 
+    : null;
+
+  if (!token) {
+    req.user = null;
+    return next();
+  }
+
+  try {
+    const decoded = jwt.verify(token, JWT_SECRET);
+    const users = await query('SELECT user_id, name, email, phone, role, status FROM users WHERE user_id = ?', [decoded.user_id]);
+    if (users && users.length > 0 && users[0].status !== 'suspended') {
+      req.user = users[0];
+    } else {
+      req.user = null;
+    }
+  } catch (err) {
+    req.user = null;
+  }
+  next();
+}
+
 function generateToken(user) {
   return jwt.sign(
     {
@@ -60,6 +85,7 @@ function generateToken(user) {
 
 module.exports = {
   authenticateToken,
+  optionalAuth,
   generateToken,
   JWT_SECRET
 };

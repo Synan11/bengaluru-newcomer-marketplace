@@ -31,6 +31,15 @@ function querySqlite(sql, params = []) {
       .replace(/FOR UPDATE/gi, '')
       .replace(/FIELD\([^)]+\)/gi, 'slot_id ASC');
 
+    const trimmed = cleanedSql.trim().toUpperCase();
+    if (trimmed.startsWith('INSERT') || trimmed.startsWith('UPDATE') || trimmed.startsWith('DELETE')) {
+      db.run(cleanedSql, params, function (err) {
+        if (err) return reject(err);
+        resolve({ insertId: this.lastID, affectedRows: this.changes });
+      });
+      return;
+    }
+
     db.all(cleanedSql, params, (err, rows) => {
       if (err) return reject(err);
       resolve(rows || []);

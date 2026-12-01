@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    width: 1920px;
+    height: 1080px;
+    background: radial-gradient(circle at 75% 30%, #1e3a8a 0%, #0f172a 50%, #020617 100%);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #f8fafc;
+    overflow: hidden;
+    position: relative;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Grid overlay for subtle tech texture */
+  .grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+
+  /* Ambient light blobs */
+  .glow-blue {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(37,99,235,0.25) 0%, transparent 70%);
+    filter: blur(80px);
+    pointer-events: none;
+  }
+
+  .glow-emerald {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(16,185,129,0.2) 0%, transparent 70%);
+    filter: blur(70px);
+    pointer-events: none;
+  }
+
+  /* Smartphone Device Mockup Container */
+  .phone-mockup {
+    width: 420px;
+    height: 860px;
+    background: #000000;
+    border-radius: 52px;
+    border: 11px solid #1e293b;
+    box-shadow: 
+      0 0 0 2px #475569,
+      0 25px 60px -15px rgba(0, 0, 0, 0.8),
+      0 0 50px rgba(37, 99, 235, 0.3);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Dynamic Island / Speaker notch */
+  .dynamic-island {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 28px;
+    background: #000;
+    border-radius: 20px;
+    z-index: 50;
+  }
+
+  /* Phone status bar */
+  .status-bar {
+    height: 48px;
+    padding: 14px 28px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    color: #0f172a;
+    z-index: 40;
+  }
+
+  .phone-screen {
+    flex: 1;
+    background: #f8fafc;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 16px 16px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+.scene1-layout {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px;
+}
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(37, 99, 235, 0.2);
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  color: #60a5fa;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+.hero-question {
+  font-size: 76px;
+  font-weight: 800;
+  line-height: 1.15;
+  background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 24px;
+  letter-spacing: -1.5px;
+}
+.sub-warning {
+  font-size: 32px;
+  font-weight: 600;
+  color: #94a3b8;
+  max-width: 900px;
+  line-height: 1.4;
+  margin-bottom: 48px;
+}
+.warning-highlight {
+  color: #f87171;
+  font-weight: 700;
+}
+.floating-elements {
+  display: flex;
+  gap: 20px;
+}
+.problem-card {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 16px 28px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="glow-blue" style="top: 15%; left: 35%;"></div>
+  <div class="scene1-layout">
+    <div class="badge-pill">📍 BENGALURU RELOCATION CHALLENGE</div>
+    <div class="hero-question">Moving to Bengaluru?</div>
+    <div class="sub-warning">
+      New city. New language. <span class="warning-highlight">Predatory broker deposits & rental scams.</span>
+    </div>
+    <div class="floating-elements">
+      <div class="problem-card">🏢 10-Month Security Deposit Traps</div>
+      <div class="problem-card">🗣️ Language Barriers</div>
+      <div class="problem-card">🚌 Water & Transit Confusion</div>
+    </div>
+  </div>
+</body>
+</html>

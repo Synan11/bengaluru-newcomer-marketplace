@@ -7,7 +7,7 @@
     "start": "node server.js",
     "dev": "node --watch server.js",
     "init-db": "node src/db/initDb.js",
-    "test": "node test/ranking.test.js"
+    "test": "node test/ranking.test.js && node test/ai.test.js && node test/ai.e2e.test.js"
   },
   "keywords": [
     "marketplace",

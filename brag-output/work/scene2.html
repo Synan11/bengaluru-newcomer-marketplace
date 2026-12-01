@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    width: 1920px;
+    height: 1080px;
+    background: radial-gradient(circle at 75% 30%, #1e3a8a 0%, #0f172a 50%, #020617 100%);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #f8fafc;
+    overflow: hidden;
+    position: relative;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Grid overlay for subtle tech texture */
+  .grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+
+  /* Ambient light blobs */
+  .glow-blue {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(37,99,235,0.25) 0%, transparent 70%);
+    filter: blur(80px);
+    pointer-events: none;
+  }
+
+  .glow-emerald {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(16,185,129,0.2) 0%, transparent 70%);
+    filter: blur(70px);
+    pointer-events: none;
+  }
+
+  /* Smartphone Device Mockup Container */
+  .phone-mockup {
+    width: 420px;
+    height: 860px;
+    background: #000000;
+    border-radius: 52px;
+    border: 11px solid #1e293b;
+    box-shadow: 
+      0 0 0 2px #475569,
+      0 25px 60px -15px rgba(0, 0, 0, 0.8),
+      0 0 50px rgba(37, 99, 235, 0.3);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Dynamic Island / Speaker notch */
+  .dynamic-island {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 28px;
+    background: #000;
+    border-radius: 20px;
+    z-index: 50;
+  }
+
+  /* Phone status bar */
+  .status-bar {
+    height: 48px;
+    padding: 14px 28px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    color: #0f172a;
+    z-index: 40;
+  }
+
+  .phone-screen {
+    flex: 1;
+    background: #f8fafc;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 16px 16px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+.scene-split {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 120px;
+}
+.left-content {
+  max-width: 720px;
+}
+.badge-blue {
+  display: inline-block;
+  background: #2563eb;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.scene-title {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+.scene-desc {
+  font-size: 22px;
+  color: #94a3b8;
+  line-height: 1.5;
+  margin-bottom: 36px;
+}
+.feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.feat-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+.feat-check {
+  width: 32px;
+  height: 32px;
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid #10b981;
+  color: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+/* Phone UI Elements */
+.app-header {
+  font-size: 17px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 10px 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.filter-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+.chips-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.chip {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  background: #e2e8f0;
+  color: #334155;
+}
+.chip-active {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(37,99,235,0.3);
+}
+
+/* Expert Card */
+.expert-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 25px -5px rgba(0,0,0,0.08);
+  margin-top: 10px;
+}
+.expert-top {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.expert-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 20px;
+}
+.expert-meta {
+  flex: 1;
+}
+.expert-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.expert-name {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f172a;
+}
+.match-badge {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid #a7f3d0;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+.expert-occ {
+  font-size: 12px;
+  color: #475569;
+  font-weight: 600;
+}
+.expert-sub {
+  font-size: 11px;
+  color: #94a3b8;
+}
+.expert-intro {
+  font-size: 12px;
+  color: #334155;
+  line-height: 1.4;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+.reason-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 14px;
+}
+.rtag {
+  background: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #dbeafe;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 6px;
+}
+.expert-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 10px;
+}
+.rating-val {
+  font-size: 14px;
+  font-weight: 800;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.star-icon {
+  color: #f59e0b;
+}
+.price-val {
+  font-size: 15px;
+  font-weight: 800;
+  color: #2563eb;
+}
+</style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="glow-blue" style="top: 20%; right: 20%;"></div>
+  <div class="scene-split">
+    <div class="left-content">
+      <div class="badge-blue">NEWCOMER EXPERIENCE</div>
+      <div class="scene-title">Hyperlocal Discovery & Bayesian Ranking</div>
+      <div class="scene-desc">
+        Filter by neighbourhood, required assistance, and regional languages. 
+        Our explainable algorithm matches you with verified residents in seconds.
+      </div>
+      <div class="feature-list">
+        <div class="feat-item"><div class="feat-check">✓</div> Verified Local Bengaluru Residents</div>
+        <div class="feat-item"><div class="feat-check">✓</div> Multi-Attribute Scoring (Service, Area, Language)</div>
+        <div class="feat-item"><div class="feat-check">✓</div> Transparent Bayesian Trust Ratings (No Fake Reviews)</div>
+      </div>
+    </div>
+
+    <!-- Phone Mockup -->
+    <div class="phone-mockup">
+      <div class="dynamic-island"></div>
+      <div class="status-bar"><span>9:41</span><span>5G 􀛨</span></div>
+      <div class="phone-screen">
+        <div class="app-header">
+          <span>LocalAssist Bengaluru</span>
+          <span style="font-size:12px; color:#2563eb; font-weight:700;">Filter (3)</span>
+        </div>
+
+        <div class="filter-label">Selected Locality & Services</div>
+        <div class="chips-row">
+          <div class="chip chip-active">📍 Koramangala</div>
+          <div class="chip chip-active">🏠 PG Inspection</div>
+          <div class="chip chip-active">🗣️ Kannada</div>
+        </div>
+
+        <div class="filter-label" style="display:flex; justify-content:space-between;">
+          <span>Top Ranked Match</span>
+          <span style="color:#10b981;">Algorithm: S+L+T+G</span>
+        </div>
+
+        <!-- Real Expert Card Component -->
+        <div class="expert-card">
+          <div class="expert-top">
+            <div class="expert-avatar">KK</div>
+            <div class="expert-meta">
+              <div class="expert-name-row">
+                <span class="expert-name">Kiran Kumar</span>
+                <span class="match-badge">96% Match</span>
+              </div>
+              <div class="expert-occ">Senior Tech Lead & Resident</div>
+              <div class="expert-sub">6 years in Koramangala</div>
+            </div>
+          </div>
+          <div class="expert-intro">
+            "Helping freshers inspect PGs, check Cauvery water supply, and verify rental lease clauses."
+          </div>
+          <div class="reason-tags">
+            <span class="rtag">✓ Covers all needs</span>
+            <span class="rtag">📍 Knows Koramangala</span>
+            <span class="rtag">🗣️ Speaks Kannada, Hindi</span>
+            <span class="rtag">🕒 Free Sat morning</span>
+          </div>
+          <div class="expert-footer">
+            <div class="rating-val">
+              <span class="star-icon">★</span> 4.8 
+              <span style="font-size:11px; color:#64748b; font-weight:500;">(14 reviews)</span>
+            </div>
+            <div class="price-val">₹450 / hr</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

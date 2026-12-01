@@ -2,7 +2,8 @@ import React, { useState, useEffect } from 'react';
 import {
   ShieldCheck, AlertTriangle, Calendar, Star, Users, CheckCircle,
   XCircle, Eye, RefreshCw, LogOut, Award, BarChart3, FileText,
-  DollarSign, ChevronRight, Search, Filter, ShieldAlert
+  DollarSign, ChevronRight, Search, Filter, ShieldAlert,
+  Bot, Sparkles, Send, Check, MapPin, Clock
 } from 'lucide-react';
 
 const API_BASE = 'http://localhost:5000/api';
@@ -30,11 +31,136 @@ export default function App() {
   const [selectedDoc, setSelectedDoc] = useState(null);
   const [actionModal, setActionModal] = useState({ open: false, type: '', expert: null, remarks: '' });
 
+  // AI Assistant States
+  const [aiMessages, setAiMessages] = useState([
+    {
+      id: 'welcome',
+      role: 'assistant',
+      content: 'Namaskara! 👋 I am the **Bengaluru AI Newcomer Assistant**.\n\nI can search our verified database of local experts using the Bayesian matching algorithm, verify real-time availability, create multi-phase settlement roadmaps, and prepare draft bookings.\n\nHow can I help you settle into Bengaluru today?',
+      suggestedQuestions: [
+        'Find student PG help in Koramangala for Saturday morning',
+        'Plan my IT relocation to Whitefield',
+        'Is Kavitha Rao available on Saturday morning?',
+        'Help me avoid Bengaluru rental broker scams'
+      ]
+    }
+  ]);
+  const [aiInput, setAiInput] = useState('');
+  const [aiLoading, setAiLoading] = useState(false);
+  const [aiStatus, setAiStatus] = useState(null);
+  const [aiConfirmingId, setAiConfirmingId] = useState(null);
+  const [aiBookingSuccess, setAiBookingSuccess] = useState(null);
+
   useEffect(() => {
     if (token) {
       loadInitialData();
+      fetchAiStatus();
     }
   }, [token]);
+
+  const fetchAiStatus = async () => {
+    try {
+      const res = await fetch(`${API_BASE}/ai/status`);
+      const data = await res.json();
+      if (data.success) {
+        setAiStatus(data);
+      }
+    } catch (err) {
+      console.warn('Failed to load AI status:', err);
+    }
+  };
+
+  const handleSendAiMessage = async (overrideText) => {
+    const text = (overrideText || aiInput).trim();
+    if (!text || aiLoading) return;
+    setAiInput('');
+
+    const userMsg = { id: `user_${Date.now()}`, role: 'user', content: text };
+    const updatedThread = [...aiMessages, userMsg];
+    setAiMessages(updatedThread);
+    setAiLoading(true);
+
+    try {
+      const history = updatedThread
+        .filter(m => m.id !== 'welcome')
+        .map(m => ({ role: m.role, content: m.content }));
+
+      const res = await fetch(`${API_BASE}/ai/chat`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          ...(token ? { Authorization: `Bearer ${token}` } : {})
+        },
+        body: JSON.stringify({ message: text, history: history.slice(-6) })
+      });
+      const data = await res.json();
+
+      if (data.success) {
+        setAiMessages(prev => [
+          ...prev,
+          {
+            id: `assistant_${Date.now()}`,
+            role: 'assistant',
+            content: data.message,
+            toolCalls: data.toolCalls || [],
+            data: data.data || {},
+            suggestedQuestions: data.suggestedQuestions || []
+          }
+        ]);
+      } else {
+        throw new Error(data.message || 'AI request failed');
+      }
+    } catch (err) {
+      setAiMessages(prev => [
+        ...prev,
+        {
+          id: `err_${Date.now()}`,
+          role: 'assistant',
+          content: `⚠️ Error communicating with AI: ${err.message}`
+        }
+      ]);
+    } finally {
+      setAiLoading(false);
+    }
+  };
+
+  const handleConfirmAiBooking = async (draft) => {
+    try {
+      setAiConfirmingId(draft.expert_id);
+      const res = await fetch(`${API_BASE}/ai/confirm-booking`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${token}`
+        },
+        body: JSON.stringify({
+          expert_id: draft.expert_id,
+          service_id: draft.service_id,
+          booking_date: draft.booking_date,
+          time_slot: draft.time_slot,
+          notes: draft.notes || 'Confirmed via AI Assistant Web Interface'
+        })
+      });
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || 'Failed to place booking');
+      }
+      setAiBookingSuccess(data.booking);
+      setAiMessages(prev => [
+        ...prev,
+        {
+          id: `sys_${Date.now()}`,
+          role: 'assistant',
+          content: `🎉 **Booking #${data.booking.booking_id} Placed Successfully!**\n\nYour session with **${draft.expert_name}** for *${draft.service_name}* on **${draft.booking_date} (${draft.time_slot})** has been placed in **requested** status.\n\nTotal: ₹${draft.amount} (Platform commission: ₹${draft.commission}, Expert payout: ₹${draft.expert_earning}).`
+        }
+      ]);
+      fetchBookings();
+    } catch (err) {
+      alert(`Booking Failed: ${err.message}`);
+    } finally {
+      setAiConfirmingId(null);
+    }
+  };
 
   const loadInitialData = async () => {
     setLoading(true);
@@ -353,6 +479,21 @@ export default function App() {
           >
             <BarChart3 className="w-4 h-4" />
             <span>Viva Algorithm & Sensitivity</span>
+          </button>
+
+          <button
+            onClick={() => { setActiveTab('ai_assistant'); fetchAiStatus(); }}
+            className={`py-3 px-4 text-xs font-semibold border-b-2 flex items-center gap-2 transition ${
+              activeTab === 'ai_assistant'
+                ? 'border-indigo-600 text-indigo-600'
+                : 'border-transparent text-slate-500 hover:text-slate-700'
+            }`}
+          >
+            <Sparkles className="w-4 h-4 text-indigo-500" />
+            <span>Bengaluru AI Assistant</span>
+            <span className="px-1.5 py-0.5 text-[9px] bg-indigo-100 text-indigo-700 rounded-full font-bold">
+              AI AGENT
+            </span>
           </button>
         </div>
       </header>
@@ -819,6 +960,336 @@ export default function App() {
                 </div>
               </div>
             )}
+          </div>
+        )}
+
+        {/* TAB 5: BENGALURU AI NEWCOMER ASSISTANT */}
+        {activeTab === 'ai_assistant' && (
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            {/* Left Sidebar: Agent Architecture & Status */}
+            <div className="space-y-6 lg:col-span-1">
+              <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-600">
+                    <Bot className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h2 className="text-base font-bold text-slate-900">AI Assistant Engine</h2>
+                    <span className="text-[11px] font-semibold text-emerald-600 flex items-center gap-1.5">
+                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                      Active & Ready
+                    </span>
+                  </div>
+                </div>
+
+                <div className="space-y-3 text-xs mb-6">
+                  <div className="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span className="text-[10px] uppercase font-bold text-slate-400 block mb-0.5">Execution Mode</span>
+                    <span className="font-semibold text-slate-800">
+                      {aiStatus?.configured_llm || 'Local Tool-Calling Engine'}
+                    </span>
+                  </div>
+
+                  <div className="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span className="text-[10px] uppercase font-bold text-slate-400 block mb-0.5">Recommendation Logic</span>
+                    <span className="font-semibold text-slate-800">
+                      Bayesian Trust + Section 7 Linear Multi-Factor
+                    </span>
+                  </div>
+
+                  <div className="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                    <span className="text-[10px] uppercase font-bold text-slate-400 block mb-0.5">Booking Safety Rule</span>
+                    <span className="font-semibold text-amber-700">
+                      Requires explicit confirmation before writing to DB
+                    </span>
+                  </div>
+                </div>
+
+                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Registered Backend Tools</h3>
+                <div className="space-y-2">
+                  {[
+                    { name: 'search_experts', desc: 'Ranks candidates via Bayesian formula' },
+                    { name: 'get_expert_details', desc: 'Fetches verified profile & review history' },
+                    { name: 'check_availability', desc: 'Verifies weekly slots & conflict detection' },
+                    { name: 'get_settlement_plan', desc: '4-phase newcomer milestone roadmap' },
+                    { name: 'initiate_booking_draft', desc: 'Calculates commission and drafts request' }
+                  ].map(tool => (
+                    <div key={tool.name} className="p-2.5 bg-indigo-50/50 rounded-lg border border-indigo-100/60 flex items-start gap-2">
+                      <span className="font-mono text-[11px] font-bold text-indigo-700">{tool.name}()</span>
+                      <span className="text-[11px] text-slate-600 flex-1">{tool.desc}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Sample Queries */}
+              <div className="bg-gradient-to-br from-indigo-900 to-slate-900 text-white rounded-2xl p-6 shadow-sm">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-indigo-200 mb-3 flex items-center gap-1.5">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>Try Sample Newcomer Prompts</span>
+                </h3>
+                <div className="space-y-2">
+                  {[
+                    'Find student PG help in Koramangala for Saturday morning',
+                    'Plan my IT relocation to Whitefield for next month',
+                    'Is Kavitha Rao available on Saturday morning?',
+                    'How do I update my Aadhaar address in Bengaluru?',
+                    'I want to book Kavitha Rao for PG inspection on Saturday morning'
+                  ].map((prompt, pIdx) => (
+                    <button
+                      key={pIdx}
+                      onClick={() => handleSendAiMessage(prompt)}
+                      className="w-full text-left text-xs p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-indigo-100 hover:text-white transition border border-white/5"
+                    >
+                      "{prompt}"
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Right Main Column: Chat Interface */}
+            <div className="lg:col-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col h-[750px] overflow-hidden">
+              {/* Chat Header */}
+              <div className="px-6 py-4 border-b border-slate-100 bg-slate-50/50 flex items-center justify-between">
+                <div className="flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white font-bold text-sm">
+                    🤖
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-slate-900 text-sm">Bengaluru AI Newcomer Concierge</h3>
+                    <p className="text-[11px] text-slate-500">Live conversation thread with backend tool-calling execution</p>
+                  </div>
+                </div>
+
+                <button
+                  onClick={() => {
+                    setAiMessages([
+                      {
+                        id: 'welcome',
+                        role: 'assistant',
+                        content: 'Namaskara! 👋 I am the **Bengaluru AI Newcomer Assistant**.\n\nI can search our verified database of local experts using the Bayesian matching algorithm, verify real-time availability, create multi-phase settlement roadmaps, and prepare draft bookings.\n\nHow can I help you settle into Bengaluru today?',
+                        suggestedQuestions: [
+                          'Find student PG help in Koramangala for Saturday morning',
+                          'Plan my IT relocation to Whitefield',
+                          'Is Kavitha Rao available on Saturday morning?',
+                          'Help me avoid Bengaluru rental broker scams'
+                        ]
+                      }
+                    ]);
+                  }}
+                  className="text-xs text-slate-500 hover:text-indigo-600 flex items-center gap-1 font-medium transition"
+                >
+                  <RefreshCw className="w-3.5 h-3.5" />
+                  <span>Reset Chat</span>
+                </button>
+              </div>
+
+              {/* Messages Scroll Area */}
+              <div className="flex-1 overflow-y-auto p-6 space-y-4">
+                {aiMessages.map((msg) => {
+                  const isUser = msg.role === 'user';
+                  return (
+                    <div key={msg.id} className={`flex gap-3 ${isUser ? 'justify-end' : 'justify-start'}`}>
+                      {!isUser && (
+                        <div className="w-8 h-8 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center text-sm font-bold flex-shrink-0">
+                          🤖
+                        </div>
+                      )}
+
+                      <div className={`max-w-[85%] rounded-2xl p-4 text-xs leading-relaxed ${
+                        isUser
+                          ? 'bg-indigo-600 text-white rounded-br-none'
+                          : 'bg-slate-50 border border-slate-200 text-slate-800 rounded-tl-none shadow-sm'
+                      }`}>
+                        {/* Message Prose */}
+                        <div className="whitespace-pre-wrap">{msg.content}</div>
+
+                        {/* Tool Trace Banner */}
+                        {msg.toolCalls && msg.toolCalls.length > 0 && (
+                          <div className="mt-3 pt-3 border-t border-slate-200/80">
+                            <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 block mb-1">
+                              ⚡ Backend Tools Invoked:
+                            </span>
+                            <div className="space-y-1">
+                              {msg.toolCalls.map((tc, tcIdx) => (
+                                <div key={tcIdx} className="font-mono text-[10px] bg-white p-2 rounded border border-indigo-100 text-slate-700">
+                                  <strong className="text-indigo-700">{tc.name}()</strong> with {JSON.stringify(tc.args)}
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+
+                        {/* Embedded Matched Experts Cards */}
+                        {msg.data && msg.data.experts && msg.data.experts.length > 0 && (
+                          <div className="mt-4 space-y-3">
+                            <h4 className="font-bold text-slate-900 text-xs flex items-center gap-1.5">
+                              <Star className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />
+                              <span>Ranked Verified Local Experts:</span>
+                            </h4>
+
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                              {msg.data.experts.map((exp) => (
+                                <div key={exp.expert_id} className="bg-white rounded-xl border border-slate-200 p-3 shadow-xs">
+                                  <div className="flex items-center gap-2.5 mb-2">
+                                    <img
+                                      src={exp.photo_url || 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150'}
+                                      alt={exp.name}
+                                      className="w-10 h-10 rounded-full object-cover border border-indigo-100"
+                                    />
+                                    <div className="flex-1 min-w-0">
+                                      <div className="flex items-center justify-between">
+                                        <h5 className="font-bold text-slate-900 truncate">{exp.name}</h5>
+                                        <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-50 text-indigo-700">
+                                          {(exp.score * 100).toFixed(0)}% Match
+                                        </span>
+                                      </div>
+                                      <p className="text-[11px] text-slate-500 truncate">{exp.occupation}</p>
+                                    </div>
+                                  </div>
+
+                                  <div className="flex items-center gap-2 text-[11px] text-slate-600 mb-2">
+                                    <span>⭐ {exp.smoothed_rating} ({exp.rating_count} reviews)</span>
+                                    <span>•</span>
+                                    <span className="font-semibold text-slate-800">From ₹{exp.starting_price}</span>
+                                  </div>
+
+                                  {/* Reason chips */}
+                                  <div className="flex flex-wrap gap-1 mb-3">
+                                    {exp.reason_chips?.slice(0, 3).map((chip, cIdx) => (
+                                      <span key={cIdx} className="text-[10px] bg-emerald-50 text-emerald-700 px-1.5 py-0.5 rounded font-medium border border-emerald-100">
+                                        ✓ {chip}
+                                      </span>
+                                    ))}
+                                  </div>
+
+                                  <button
+                                    onClick={() => handleSendAiMessage(`I want to book ${exp.name} for PG inspection on Saturday morning`)}
+                                    className="w-full py-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold rounded-lg text-xs transition"
+                                  >
+                                    Draft Booking with {exp.name.split(' ')[0]}
+                                  </button>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+
+                        {/* Embedded Settlement Plan */}
+                        {msg.data && msg.data.settlementPlan && (
+                          <div className="mt-4 p-4 bg-emerald-50/60 rounded-xl border border-emerald-200">
+                            <h4 className="font-bold text-emerald-900 text-xs mb-2">
+                              🗺️ {msg.data.settlementPlan.title}
+                            </h4>
+                            <div className="space-y-2">
+                              {msg.data.settlementPlan.phases.map((ph, phIdx) => (
+                                <div key={phIdx} className="bg-white p-2.5 rounded-lg border border-emerald-100">
+                                  <h5 className="font-bold text-slate-900 text-xs">Phase {ph.phase}: {ph.title}</h5>
+                                  <p className="text-[11px] text-slate-600 mb-1">{ph.goal}</p>
+                                  <ul className="list-disc list-inside text-[11px] text-slate-500 space-y-0.5">
+                                    {ph.checklist.map((c, cIdx) => (
+                                      <li key={cIdx}>{c}</li>
+                                    ))}
+                                  </ul>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+
+                        {/* Embedded Draft Booking Confirmation Card */}
+                        {msg.data && msg.data.bookingDraft && (
+                          <div className="mt-4 p-4 bg-amber-50 rounded-xl border border-amber-200 shadow-sm">
+                            <div className="flex items-center gap-1.5 text-amber-800 font-bold text-xs mb-2">
+                              <AlertTriangle className="w-4 h-4 text-amber-600" />
+                              <span>Requires Confirmation to Finalize</span>
+                            </div>
+
+                            <div className="space-y-1 text-slate-700 text-xs mb-3">
+                              <div><strong>Expert:</strong> {msg.data.bookingDraft.expert_name}</div>
+                              <div><strong>Service:</strong> {msg.data.bookingDraft.service_name}</div>
+                              <div><strong>Date & Slot:</strong> {msg.data.bookingDraft.booking_date} ({msg.data.bookingDraft.time_slot})</div>
+                              <div><strong>Total Amount:</strong> ₹{msg.data.bookingDraft.amount}</div>
+                              <div><strong>Commission (20%):</strong> ₹{msg.data.bookingDraft.commission}</div>
+                              <div><strong>Expert Net Earning:</strong> ₹{msg.data.bookingDraft.expert_earning}</div>
+                            </div>
+
+                            <button
+                              onClick={() => handleConfirmAiBooking(msg.data.bookingDraft)}
+                              disabled={aiConfirmingId === msg.data.bookingDraft.expert_id}
+                              className="w-full py-2 bg-amber-600 hover:bg-amber-700 text-white font-bold rounded-lg text-xs transition flex items-center justify-center gap-1.5"
+                            >
+                              {aiConfirmingId === msg.data.bookingDraft.expert_id ? (
+                                <RefreshCw className="w-3.5 h-3.5 animate-spin" />
+                              ) : (
+                                <>
+                                  <Check className="w-4 h-4" />
+                                  <span>Confirm & Request Booking Now</span>
+                                </>
+                              )}
+                            </button>
+                          </div>
+                        )}
+
+                        {/* Suggested Questions */}
+                        {msg.suggestedQuestions && msg.suggestedQuestions.length > 0 && (
+                          <div className="mt-3 pt-3 border-t border-slate-200/60">
+                            <span className="text-[10px] text-slate-400 font-semibold block mb-1.5">💡 Suggested Follow-ups:</span>
+                            <div className="flex flex-wrap gap-1.5">
+                              {msg.suggestedQuestions.map((sug, sIdx) => (
+                                <button
+                                  key={sIdx}
+                                  onClick={() => handleSendAiMessage(sug)}
+                                  className="text-[11px] bg-white hover:bg-indigo-50 text-indigo-700 px-2.5 py-1 rounded-full border border-indigo-100 transition"
+                                >
+                                  {sug}
+                                </button>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                {aiLoading && (
+                  <div className="flex items-center gap-2 text-xs text-slate-500 italic p-2 bg-slate-50 rounded-xl w-fit">
+                    <RefreshCw className="w-3.5 h-3.5 animate-spin text-indigo-600" />
+                    <span>AI Assistant is analyzing database & verified expert schedules...</span>
+                  </div>
+                )}
+              </div>
+
+              {/* Chat Input Bar */}
+              <div className="p-4 bg-slate-50 border-t border-slate-200">
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    handleSendAiMessage();
+                  }}
+                  className="flex gap-2"
+                >
+                  <input
+                    type="text"
+                    value={aiInput}
+                    onChange={(e) => setAiInput(e.target.value)}
+                    placeholder="Ask about Bengaluru areas, finding PGs, commute routes, or booking experts..."
+                    className="flex-1 text-xs px-4 py-2.5 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                    disabled={aiLoading}
+                  />
+                  <button
+                    type="submit"
+                    disabled={!aiInput.trim() || aiLoading}
+                    className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition shadow-sm"
+                  >
+                    <Send className="w-3.5 h-3.5" />
+                    <span>Send</span>
+                  </button>
+                </form>
+              </div>
+            </div>
           </div>
         )}
       </main>

@@ -86,6 +86,39 @@ $$\text{Smoothed Rating} = \frac{C \cdot m + \sum \text{ratings}}{C + n}, \quad 
 
 ---
 
+## 🤖 Bengaluru AI Newcomer Assistant & Tool-Calling Architecture
+
+The platform features an autonomous AI Agent that helps newcomers settle into Bengaluru by answering natural-language queries, searching real database records, explaining algorithm recommendation scores, constructing phased settlement roadmaps, and drafting bookings.
+
+### 🧠 Agent Capabilities & Backend Tools
+The LLM dynamically selects and invokes backend tools against the real database:
+
+1. **`search_experts(needs, area, language, day, slot, category)`**:
+   - Queries verified Bengaluru experts and runs the platform's multi-factor Bayesian ranking formula.
+   - Generates human-readable Reason Chips and explains *why* each expert was matched.
+2. **`get_expert_details(expert_id, name)`**:
+   - Fetches full profile, pricing per visit/hour, areas, languages, and verified reviews.
+3. **`check_availability(expert_id, booking_date, weekday, time_slot)`**:
+   - Verifies recurring weekly slots and queries the `bookings` table for slot collision prevention.
+4. **`get_settlement_plan(user_type, target_area, language)`**:
+   - Generates an actionable 4-phase newcomer roadmap (Housing Due-Diligence, Route Trials, Neighborhood Essentials, Civic Setup) and attaches matched experts for each phase.
+5. **`initiate_booking_draft(expert_id, service_id, booking_date, time_slot, notes)`**:
+   - Computes fee and 20% platform commission, preparing a draft booking.
+   - **Enforces Safety Rule**: Never creates a booking without explicit user confirmation.
+
+### ⚙️ AI Configuration & Zero-Config Execution
+- **Google Gemini (Live Function Calling)**:
+  - Add your API key to `backend/.env`:
+    ```bash
+    GEMINI_API_KEY=your_gemini_api_key_here
+    GEMINI_MODEL=gemini-2.0-flash
+    ```
+- **Zero-Config Local Fallback Engine**:
+  - If no external API key is provided, the backend seamlessly falls back to its built-in local tool-calling engine, executing the exact same backend tools and ranking formulas against the database.
+- **Frontend Security**: API keys are strictly kept on the backend in environment variables and are never exposed to the frontend.
+
+---
+
 ## 🛡️ Trust & Safety Rules
 1. **One review per booking**: `reviews.booking_id` is unique.
 2. **Review eligibility**: Review accepted only when booking status is `completed` and user is the actual customer.

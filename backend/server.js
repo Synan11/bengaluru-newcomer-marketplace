@@ -14,6 +14,7 @@ const bookingRoutes = require('./src/routes/bookings');
 const reviewRoutes = require('./src/routes/reviews');
 const reportRoutes = require('./src/routes/reports');
 const adminRoutes = require('./src/routes/admin');
+const aiRoutes = require('./src/routes/ai');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -51,6 +52,7 @@ app.use('/api/bookings', bookingRoutes);
 app.use('/api/reviews', reviewRoutes);
 app.use('/api/reports', reportRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/ai', aiRoutes);
 
 // Error Handling Middleware
 app.use((err, req, res, next) => {

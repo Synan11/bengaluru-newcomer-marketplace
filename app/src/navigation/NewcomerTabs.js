@@ -9,6 +9,7 @@ import ExpertProfileScreen from '../screens/newcomer/ExpertProfileScreen';
 import BookScreen from '../screens/newcomer/BookScreen';
 import MyBookingsScreen from '../screens/newcomer/MyBookingsScreen';
 import ProfileScreen from '../screens/newcomer/ProfileScreen';
+import AiAssistantScreen from '../screens/newcomer/AiAssistantScreen';
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
@@ -42,6 +43,11 @@ function HomeStack() {
         component={BookScreen}
         options={{ title: 'Request Assistance' }}
       />
+      <Stack.Screen
+        name="AiAssistant"
+        component={AiAssistantScreen}
+        options={{ title: 'Bengaluru AI Assistant' }}
+      />
     </Stack.Navigator>
   );
 }
@@ -67,6 +73,7 @@ export default function NewcomerTabs({ onLogout, user }) {
         tabBarIcon: ({ color, size }) => {
           let icon = '🔍';
           if (route.name === 'SearchTab') icon = '🔍';
+          if (route.name === 'AIAssistant') icon = '🤖';
           if (route.name === 'MyBookings') icon = '📅';
           if (route.name === 'UserProfile') icon = '👤';
           return <Text style={{ fontSize: 20 }}>{icon}</Text>;
@@ -77,6 +84,16 @@ export default function NewcomerTabs({ onLogout, user }) {
         name="SearchTab"
         component={HomeStack}
         options={{ title: 'Find Experts' }}
+      />
+      <Tab.Screen
+        name="AIAssistant"
+        component={AiAssistantScreen}
+        options={{
+          headerShown: true,
+          title: 'AI Assistant',
+          headerStyle: { backgroundColor: '#FFFFFF' },
+          headerTitleStyle: { fontWeight: '700', fontSize: 16 }
+        }}
       />
       <Tab.Screen
         name="MyBookings"

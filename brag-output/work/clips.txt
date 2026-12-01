@@ -1,0 +1,5 @@
+file 'C:/Users/moham/.gemini/antigravity/scratch/bengaluru-newcomer-marketplace/brag-output/work/scene1.mp4'
+file 'C:/Users/moham/.gemini/antigravity/scratch/bengaluru-newcomer-marketplace/brag-output/work/scene2.mp4'
+file 'C:/Users/moham/.gemini/antigravity/scratch/bengaluru-newcomer-marketplace/brag-output/work/scene3.mp4'
+file 'C:/Users/moham/.gemini/antigravity/scratch/bengaluru-newcomer-marketplace/brag-output/work/scene4.mp4'
+file 'C:/Users/moham/.gemini/antigravity/scratch/bengaluru-newcomer-marketplace/brag-output/work/scene5.mp4'
